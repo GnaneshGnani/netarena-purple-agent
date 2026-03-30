@@ -1,0 +1,3 @@
+.env
+test_litellm_key.py
+__pycache__/
